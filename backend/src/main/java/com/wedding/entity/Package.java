@@ -15,6 +15,7 @@ public class Package {
     @TableId(type = IdType.AUTO)
     private Long id;
     private String name;
+    private String category;
     private BigDecimal price;
     private String description;
     private String imageUrl;

@@ -22,6 +22,7 @@
               <el-menu-item index="/packages">婚纱套餐</el-menu-item>
               <el-menu-item index="/photographers">摄影师</el-menu-item>
               <el-menu-item index="/reservation">在线预约</el-menu-item>
+              <el-menu-item index="/orders">订单管理</el-menu-item>
             </el-menu>
           </el-col>
         </el-row>

@@ -17,6 +17,7 @@ public class Reservation {
     private String phone;
     private Long packageId;
     private LocalDate shootingDate;
+    private String shootingTime;
     private String remark;
     private String status;
     private LocalDateTime createTime;

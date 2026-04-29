@@ -4,6 +4,7 @@ import Home from '../views/Home.vue'
 import Packages from '../views/Packages.vue'
 import Photographers from '../views/Photographers.vue'
 import Reservation from '../views/Reservation.vue'
+import Orders from '../views/Orders.vue'
 
 Vue.use(VueRouter)
 
@@ -27,6 +28,11 @@ const routes = [
     path: '/reservation',
     name: 'Reservation',
     component: Reservation
+  },
+  {
+    path: '/orders',
+    name: 'Orders',
+    component: Orders
   }
 ]
 
